@@ -80,7 +80,9 @@ python scripts/PCM_PHASE2E7_INTEGRAL_v1_1.py \
 
 ```bash
 : "${PCM_ROOT:?Select the private project root}"
-python scripts/PCM_PHASE2F_LATERALITY.py --root "$PCM_ROOT"
+python extensions/phase2f_final/PCM_PHASE2F_LATERALITY.py --root "$PCM_ROOT"
 ```
 
 Do not run historical scripts with Python optimization flags. Some historical gates use assertions. The original scripts can download files, package outputs or write to external directories. The verification CLI never launches those entry points.
+
+The final Phase 2F version was recovered from the executed results archive; the earlier candidate remains in the frozen inventory. See [manuscript evidence](MANUSCRIPT_EVIDENCE.md) for the correction and source hashes.

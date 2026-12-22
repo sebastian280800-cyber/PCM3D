@@ -35,10 +35,12 @@ Strict QC uses ACCEPT. Expanded QC also includes ACCEPT_WITH_CAUTION. REJECT is 
 
 Phase 2E collapses repeated lesions or canonical rays to a median within case for each comparison, then tests signed deltas using Wilcoxon signed ranks. The change is MRI-derived minus atlas-derived. Holm adjustment is performed within dataset and QC subset.
 
-[Phase 2F](../scripts/PCM_PHASE2F_LATERALITY.py) assigns side from the signed lateral displacement relative to the pontine reference. It pairs ipsilateral and contralateral rays within a lesion and excludes the midline family from paired contrasts. Continuous effects are medians of differences. Binary effects are mean paired differences in percentage points, with an exact binomial test of discordant pairs. Holm families are defined by cohort and stratum.
+[Final Phase 2F](../extensions/phase2f_final/PCM_PHASE2F_LATERALITY.py) assigns side from the signed lateral displacement relative to the pontine reference. It pairs ipsilateral and contralateral rays within a lesion and excludes the midline family from paired contrasts. Continuous effects are medians of differences. Binary effects are mean paired differences in percentage points, with an exact binomial test of discordant pairs. Holm families are defined by cohort and stratum.
 
 A sensitivity analysis retains one lesion per identifier prefix, choosing the largest core with lesion ID as a tie-break. Another excludes absolute offsets under 5 mm. Repeated observations may share a subject. These tests remain exploratory.
 
 ## Arterial symmetry
 
 Left probability channels are reflected in physical coordinates and compared with right channels at 0.05, 0.10 and 0.20. Plane shifts are −2, 0 and +2 mm around the MNI origin or SRI24 pontine reference. The latter is a surrogate for the midsagittal plane. A change in mirrored Dice combines registration, interpolation and the plane convention. It cannot isolate a biological difference or an operative hazard.
+
+The final implementation clips probability arrays to [0,1] in memory before reflection after finite-value and numerical-tolerance checks. See [manuscript evidence](MANUSCRIPT_EVIDENCE.md) for the archived implementation and vascular concordance exports.

@@ -61,3 +61,7 @@ Archived filenames retain their original version identifiers. Unchanged means by
 | [PCM_PHASE2E5C_GPU_EXPANSION_AUTO_v1_0.ipynb](../notebooks/PCM_PHASE2E5C_GPU_EXPANSION_AUTO_v1_0.ipynb) | Guarded |
 | [PCM_PHASE2E5C_GPU_EXPANSION_v1_0.ipynb](../notebooks/PCM_PHASE2E5C_GPU_EXPANSION_v1_0.ipynb) | Guarded |
 | [PCM_PHASE2E5C_KAGGLE_BRIDGE_v1_0.ipynb](../notebooks/PCM_PHASE2E5C_KAGGLE_BRIDGE_v1_0.ipynb) | Guarded |
+
+## Recovered final evidence extension
+
+The candidate inventory above remains unchanged. For Phase 2F reruns, use the [byte-matched final executed script](../extensions/phase2f_final/PCM_PHASE2F_LATERALITY.py). See [evidence provenance](MANUSCRIPT_EVIDENCE.md) for source hashes and additional vascular summary files.
