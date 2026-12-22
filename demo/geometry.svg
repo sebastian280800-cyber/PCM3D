@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 482" width="1100" height="482" role="img">
+<title>PCM3D • synthetic geometry and sampling accuracy</title>
+<desc>Axial section through an ellipsoidal target with twelve rays. The 210 degree ray crosses the insert. Errors are compared with the sampling interval for three elevations.</desc>
+<rect width="1100" height="482" fill="#F7FAFC" rx="12"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="34" y="37" font-size="15" fill="#007E78" font-weight="700" text-anchor="start">01   /   AXIAL SECTION</text>
+<text x="34" y="64" font-size="23" fill="#122E46" font-weight="700" text-anchor="start">Entry to first target contact</text>
+<line x1="490.00" y1="32.00" x2="490.00" y2="450.00" stroke="#D4E1E9" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="250.0" cy="247.0" rx="191.79155351578964" ry="161.10490495326331" fill="#E9F1F6" stroke="#86A6BA" stroke-width="1.6"/>
+<ellipse cx="230.75" cy="262.4" rx="30.177713631088753" ry="37.722142038860945" fill="#FCDFCA" stroke="#B45022" stroke-width="1.6"/>
+<ellipse cx="300.05" cy="223.9" rx="23.1" ry="30.8" fill="#9DDDD5" stroke="#007E78" stroke-width="1.6"/>
+<line x1="323.15" y1="223.90" x2="439.81" y2="223.90" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="439.81" cy="223.90" r="4" fill="#122E46"/>
+<line x1="321.25" y1="211.66" x2="411.21" y2="159.72" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="411.21" cy="159.72" r="4" fill="#122E46"/>
+<line x1="314.14" y1="199.49" x2="362.16" y2="116.32" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="362.16" cy="116.32" r="4" fill="#122E46"/>
+<line x1="300.05" y1="193.10" x2="300.05" y2="91.48" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="300.05" cy="91.48" r="4" fill="#122E46"/>
+<line x1="285.96" y1="199.49" x2="221.41" y2="87.69" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="221.41" cy="87.69" r="4" fill="#122E46"/>
+<line x1="278.85" y1="211.66" x2="126.53" y2="123.72" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="126.53" cy="123.72" r="4" fill="#122E46"/>
+<line x1="276.95" y1="223.90" x2="60.19" y2="223.90" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="60.19" cy="223.90" r="4" fill="#122E46"/>
+<line x1="278.85" y1="236.14" x2="95.23" y2="342.15" stroke="#122E46" stroke-width="3" stroke-linecap="round"/>
+<circle cx="95.23" cy="342.15" r="4" fill="#122E46"/>
+<line x1="258.59" y1="247.84" x2="203.83" y2="279.45" stroke="#B45022" stroke-width="6" stroke-linecap="round"/>
+<text x="83.23319428876911" y="358.1510379119385" font-size="15" fill="#122E46" font-weight="700" text-anchor="end">210°</text>
+<line x1="285.96" y1="248.31" x2="197.28" y2="401.90" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="197.28" cy="401.90" r="4" fill="#122E46"/>
+<line x1="300.05" y1="254.70" x2="300.05" y2="402.52" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="300.05" cy="402.52" r="4" fill="#122E46"/>
+<line x1="314.14" y1="248.31" x2="381.22" y2="364.49" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="381.22" cy="364.49" r="4" fill="#122E46"/>
+<line x1="321.25" y1="236.14" x2="431.26" y2="299.65" stroke="#7191A5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="431.26" cy="299.65" r="4" fill="#122E46"/>
+<circle cx="300.05" cy="223.90" r="4" fill="#007E78"/>
+<circle cx="49.00" cy="448.00" r="5" fill="#007E78"/>
+<text x="62" y="453" font-size="16" fill="#122E46" font-weight="400" text-anchor="start">Target</text>
+<circle cx="170.00" cy="448.00" r="5" fill="#B45022"/>
+<text x="183" y="453" font-size="16" fill="#122E46" font-weight="400" text-anchor="start">Insert</text>
+<circle cx="282.00" cy="448.00" r="5" fill="#122E46"/>
+<text x="295" y="453" font-size="16" fill="#122E46" font-weight="400" text-anchor="start">Shell entry</text>
+<text x="530" y="37" font-size="15" fill="#007E78" font-weight="700" text-anchor="start">02   /   NUMERICAL CHECK</text>
+<text x="530" y="64" font-size="23" fill="#122E46" font-weight="700" text-anchor="start">Insert length at 210°</text>
+<text x="530" y="101" font-size="16" fill="#496477" font-weight="400" text-anchor="start">The same bearing crosses the insert at all three elevations.</text>
+<text x="530" y="126" font-size="16" fill="#496477" font-weight="400" text-anchor="start">Points show the absolute error of midpoint sampling.</text>
+<text x="530" y="180" font-size="15" fill="#122E46" font-weight="700" text-anchor="start">Elevation</text>
+<text x="653" y="180" font-size="15" fill="#122E46" font-weight="700" text-anchor="start">Exact length</text>
+<text x="803" y="180" font-size="15" fill="#122E46" font-weight="700" text-anchor="start">Absolute error (mm)</text>
+<line x1="803.00" y1="201.00" x2="803.00" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="803.0" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="850.80" y1="201.00" x2="850.80" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="850.8" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.05</text>
+<line x1="898.60" y1="201.00" x2="898.60" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="898.6" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.10</text>
+<line x1="946.40" y1="201.00" x2="946.40" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="946.4" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.15</text>
+<line x1="994.20" y1="201.00" x2="994.20" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="994.2" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.20</text>
+<line x1="1042.00" y1="201.00" x2="1042.00" y2="356.00" stroke="#CBDCE6" stroke-width="1" stroke-linecap="round"/>
+<text x="1042.0" y="380" font-size="13" fill="#496477" font-weight="400" text-anchor="middle">0.25</text>
+<text x="530" y="227" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">-25°</text>
+<text x="653" y="227" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">16.18 mm</text>
+<line x1="803.00" y1="222.00" x2="982.13" y2="222.00" stroke="#007E78" stroke-width="4" stroke-linecap="round"/>
+<circle cx="982.13" cy="222.00" r="6" fill="#007E78"/>
+<text x="530" y="283" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">0°</text>
+<text x="653" y="283" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">16.42 mm</text>
+<line x1="803.00" y1="278.00" x2="825.78" y2="278.00" stroke="#007E78" stroke-width="4" stroke-linecap="round"/>
+<circle cx="825.78" cy="278.00" r="6" fill="#007E78"/>
+<text x="530" y="339" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">+25°</text>
+<text x="653" y="339" font-size="17" fill="#122E46" font-weight="400" text-anchor="start">10.37 mm</text>
+<line x1="803.00" y1="334.00" x2="943.85" y2="334.00" stroke="#007E78" stroke-width="4" stroke-linecap="round"/>
+<circle cx="943.85" cy="334.00" r="6" fill="#007E78"/>
+<line x1="530.00" y1="409.00" x2="1052.00" y2="409.00" stroke="#D4E1E9" stroke-width="1" stroke-linecap="round"/>
+<text x="530" y="449" font-size="16" fill="#122E46" font-weight="700" text-anchor="start">36 synthetic rays    /    0.25 mm maximum sampling step</text>
+</g></svg>
