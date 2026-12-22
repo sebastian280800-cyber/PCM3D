@@ -1,0 +1,102 @@
+{
+  "locked_lesions": 156,
+  "locked_cases": 155,
+  "usable_primary_lesions": 150,
+  "paired_finite_distance_lesions": 150,
+  "atlas_threshold": 0.1,
+  "atlas_distance_summary_mm": {
+    "n": 150,
+    "mean": 0.2716156492596831,
+    "sd": 0.9997776291735477,
+    "median": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "min": 0.0,
+    "max": 5.916079783099616
+  },
+  "xuvessel_distance_summary_mm": {
+    "n": 150,
+    "mean": 3.1499988909205685,
+    "sd": 4.780150546673006,
+    "median": 1.0,
+    "q1": 0.0,
+    "q3": 4.123105625617661,
+    "min": 0.0,
+    "max": 24.73863375370596
+  },
+  "paired_difference_xuvessel_minus_atlas_mm": {
+    "n": 150,
+    "mean": 2.878383241660886,
+    "sd": 4.798357947742235,
+    "median": 1.0,
+    "q1": 0.0,
+    "q3": 4.0,
+    "min": -5.385164807134504,
+    "max": 24.73863375370596
+  },
+  "absolute_distance_difference_mm": {
+    "n": 150,
+    "mean": 3.103505889236463,
+    "sd": 4.654948152024077,
+    "median": 1.4142135623730951,
+    "q1": 0.0,
+    "q3": 4.092329219213245,
+    "min": 0.0,
+    "max": 24.73863375370596
+  },
+  "spearman_rho": 0.13443882487619938,
+  "spearman_p": 0.10096079911799748,
+  "pearson_r": 0.08632982217513754,
+  "pearson_p": 0.29351695513044257,
+  "wilcoxon_statistic": 173.5,
+  "wilcoxon_p": 6.557806974030254e-13,
+  "proximity_agreement": [
+    {
+      "threshold_mm": 0.0,
+      "n": 150,
+      "atlas_positive_rate": 0.9133333333333333,
+      "xuvessel_positive_rate": 0.46,
+      "agreement_rate": 0.49333333333333335,
+      "atlas_negative_xuvessel_positive": 4,
+      "atlas_positive_xuvessel_negative": 72,
+      "exact_mcnemar_p": 3.589836803538052e-17
+    },
+    {
+      "threshold_mm": 2.0,
+      "n": 150,
+      "atlas_positive_rate": 0.94,
+      "xuvessel_positive_rate": 0.5733333333333334,
+      "agreement_rate": 0.58,
+      "atlas_negative_xuvessel_positive": 4,
+      "atlas_positive_xuvessel_negative": 59,
+      "exact_mcnemar_p": 1.3821257506541063e-13
+    },
+    {
+      "threshold_mm": 5.0,
+      "n": 150,
+      "atlas_positive_rate": 0.9866666666666667,
+      "xuvessel_positive_rate": 0.7866666666666666,
+      "agreement_rate": 0.7866666666666666,
+      "atlas_negative_xuvessel_positive": 1,
+      "atlas_positive_xuvessel_negative": 31,
+      "exact_mcnemar_p": 1.5366822481155396e-08
+    },
+    {
+      "threshold_mm": 10.0,
+      "n": 150,
+      "atlas_positive_rate": 1.0,
+      "xuvessel_positive_rate": 0.9066666666666666,
+      "agreement_rate": 0.9066666666666666,
+      "atlas_negative_xuvessel_positive": 0,
+      "atlas_positive_xuvessel_negative": 14,
+      "exact_mcnemar_p": 0.0001220703125
+    }
+  ],
+  "failures": 0,
+  "interpretation_boundary": {
+    "UBA167": "standardized probabilistic arterial reference; not patient-specific anatomy",
+    "Xuvessel": "case-specific MRI-derived vascular segmentation; not angiographic ground truth",
+    "vessel_name_mapping": false,
+    "vascular_injury_risk_inference": false
+  }
+}

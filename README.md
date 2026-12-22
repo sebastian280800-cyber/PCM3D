@@ -65,3 +65,7 @@ The original grid specifies 9,828 rays. The supplied expanded fourth-ventricle s
 | [tests](tests/) | Integrity, known-answer, error handling and rendering tests |
 
 The complete imaging pipeline requires private inputs, original software environments and missing upstream stages. See [data access and release conditions](docs/RELEASE.md) before changing visibility or running a historical script. [Citation status](CITATION.md)
+
+## Final manuscript evidence
+
+See [the evidence supplement](docs/MANUSCRIPT_EVIDENCE.md) for the recovered final Phase 2F implementation and byte-preserved Phase 2D1 vascular summary exports. These additions are separate from the frozen 41-file candidate inventory.
