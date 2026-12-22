@@ -1,0 +1,7 @@
+cohort,n,cases,subject_proxies,left,right,midline,near_midline
+eligible,156,155,140,78,78,0,13
+canonical_complete,152,151,136,76,76,0,12
+complete,152,151,136,76,76,0,12
+offset_ge5,140,139,124,68,72,0,0
+one_per_subject_proxy,136,136,136,67,69,0,12
+offset_ge5_one_per_subject_proxy,124,124,124,59,65,0,0

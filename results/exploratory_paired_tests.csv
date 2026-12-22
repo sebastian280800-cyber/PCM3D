@@ -1,0 +1,47 @@
+dataset,subset,group,metric,n_cases,median_delta,p,p_holm
+lesion_proximity,strict,"('brainstem',)",delta_distance_mm,94,1.4664082276891417,2.3749355697422294e-09,2.3749355697422294e-09
+lesion_proximity,strict,"('cerebellum',)",delta_distance_mm,93,-2.4894172636715766,2.2024770921068702e-10,4.4049541842137403e-10
+lesion_proximity,expanded,"('brainstem',)",delta_distance_mm,153,1.0,3.725210049300723e-11,3.725210049300723e-11
+lesion_proximity,expanded,"('cerebellum',)",delta_distance_mm,155,-2.23606797749979,7.297016444349799e-14,1.4594032888699598e-13
+same_ray_metrics,strict,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_intersection_mm,94,0.0,1.0,1.0
+same_ray_metrics,strict,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_clearance_mm,94,4.1751861572265625,9.642428339100897e-14,1.9284856678201792e-12
+same_ray_metrics,strict,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_clearance_mm,93,4.634529113769531,7.807582883712718e-14,1.6395924055796707e-12
+same_ray_metrics,strict,"('brainstem', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('brainstem', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_clearance_mm,93,2.845195770263672,9.75872111865345e-10,1.4638081677980174e-08
+same_ray_metrics,strict,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_intersection_mm,94,0.0,0.34523107177184,1.0
+same_ray_metrics,strict,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_clearance_mm,94,3.4258785247802734,3.3557912744350014e-12,6.376003421426502e-11
+same_ray_metrics,strict,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_intersection_mm,93,0.0,0.10880943004054569,1.0
+same_ray_metrics,strict,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_clearance_mm,93,3.9263477325439453,4.061375313335071e-12,7.310475564003127e-11
+same_ray_metrics,strict,"('brainstem', 'RETROSIGMOID', 'LEFT')",delta_intersection_mm,94,0.0,0.0001897064705661897,0.002655890587926656
+same_ray_metrics,strict,"('brainstem', 'RETROSIGMOID', 'LEFT')",delta_clearance_mm,94,0.8044509887695312,2.726473668367118e-10,4.3623578693873884e-09
+same_ray_metrics,strict,"('brainstem', 'RETROSIGMOID', 'RIGHT')",delta_intersection_mm,94,0.0,0.0021815615385407695,0.028360300001030004
+same_ray_metrics,strict,"('brainstem', 'RETROSIGMOID', 'RIGHT')",delta_clearance_mm,94,1.788581371307373,1.4519479945807743e-11,2.4683115907873164e-10
+same_ray_metrics,strict,"('cerebellum', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('cerebellum', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('cerebellum', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_intersection_mm,92,0.0,1.0,1.0
+same_ray_metrics,strict,"('cerebellum', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('cerebellum', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_intersection_mm,93,0.0,1.0,1.0
+same_ray_metrics,strict,"('cerebellum', 'RETROSIGMOID', 'LEFT')",delta_intersection_mm,93,0.0,0.15286069407970188,1.0
+same_ray_metrics,strict,"('cerebellum', 'RETROSIGMOID', 'RIGHT')",delta_intersection_mm,93,0.0,0.005506385295466259,0.06607662354559511
+same_ray_metrics,expanded,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_intersection_mm,153,0.0,0.17971249487899976,1.0
+same_ray_metrics,expanded,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_clearance_mm,153,3.8260626792907715,2.5480722121403915e-20,5.350951645494822e-19
+same_ray_metrics,expanded,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_intersection_mm,152,0.0,0.7150006546880893,1.0
+same_ray_metrics,expanded,"('brainstem', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_clearance_mm,152,3.9345130920410156,6.554075519969305e-19,1.310815103993861e-17
+same_ray_metrics,expanded,"('brainstem', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_intersection_mm,151,0.0,1.0,1.0
+same_ray_metrics,expanded,"('brainstem', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_clearance_mm,151,2.711658477783203,1.390013046842264e-14,2.0850195702633961e-13
+same_ray_metrics,expanded,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_intersection_mm,153,0.0,0.5700608835629815,1.0
+same_ray_metrics,expanded,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_clearance_mm,153,3.0395421981811523,4.919218672441136e-18,9.346515477638159e-17
+same_ray_metrics,expanded,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_intersection_mm,152,0.0,0.5540338584644349,1.0
+same_ray_metrics,expanded,"('brainstem', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_clearance_mm,152,3.2032485008239746,2.0628031389550886e-16,3.5067653362236507e-15
+same_ray_metrics,expanded,"('brainstem', 'RETROSIGMOID', 'LEFT')",delta_intersection_mm,153,0.0,1.0806242297709092e-05,0.00015128739216792729
+same_ray_metrics,expanded,"('brainstem', 'RETROSIGMOID', 'LEFT')",delta_clearance_mm,153,0.581547737121582,1.9050031952259726e-15,3.048005112361556e-14
+same_ray_metrics,expanded,"('brainstem', 'RETROSIGMOID', 'RIGHT')",delta_intersection_mm,153,0.0,7.894137266264323e-05,0.0010262378446143621
+same_ray_metrics,expanded,"('brainstem', 'RETROSIGMOID', 'RIGHT')",delta_clearance_mm,153,1.074416160583496,1.6704913371584497e-16,3.0068844068852092e-15
+same_ray_metrics,expanded,"('cerebellum', 'ANTERIOR_PETROSAL_KAWASE', 'LEFT')",delta_intersection_mm,155,0.0,1.0,1.0
+same_ray_metrics,expanded,"('cerebellum', 'ANTERIOR_PETROSAL_KAWASE', 'RIGHT')",delta_intersection_mm,154,0.0,1.0,1.0
+same_ray_metrics,expanded,"('cerebellum', 'EEA_TRANSCLIVAL', 'MIDLINE')",delta_intersection_mm,152,0.0,1.0,1.0
+same_ray_metrics,expanded,"('cerebellum', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'LEFT')",delta_intersection_mm,155,0.0,0.31731050786291415,1.0
+same_ray_metrics,expanded,"('cerebellum', 'POSTERIOR_PETROSAL_RETROLABYRINTHINE', 'RIGHT')",delta_intersection_mm,154,0.0,0.31731050786291415,1.0
+same_ray_metrics,expanded,"('cerebellum', 'RETROSIGMOID', 'LEFT')",delta_intersection_mm,155,0.0,0.002901721808404778,0.03482066170085733
+same_ray_metrics,expanded,"('cerebellum', 'RETROSIGMOID', 'RIGHT')",delta_intersection_mm,154,0.0,0.08729898075955173,0.960288788355069

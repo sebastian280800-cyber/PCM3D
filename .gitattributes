@@ -1,0 +1,5 @@
+* text=auto eol=lf
+scripts/** -text linguist-vendored
+notebooks/** -text linguist-vendored
+results/*.csv -text
+*.png binary
